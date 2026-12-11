@@ -37,15 +37,17 @@ I'm a freelancer with a background that spans diverse fields, including **Full-s
 ## Certifications
 
 <!--START_SECTION:badges-->
+[![AWS Certified DevOps Engineer – Professional](https://images.credly.com/size/80x80/images/bd31ef42-d460-493e-8503-39592aaf0458/image.png)](https://www.credly.com/badges/285574de-d739-4310-af9f-671b5e5d276f)
 [![AWS Certified Generative AI Developer - Professional Early Adopter](https://images.credly.com/size/80x80/images/9de9a2f7-3259-4720-bb74-095563bb1e49/blob)](https://www.credly.com/badges/2c8ff923-b957-48c2-bdb7-5265439269dd)
 [![AWS Certified Generative AI Developer - Professional](https://images.credly.com/size/80x80/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/blob)](https://www.credly.com/badges/7cbbeabf-376a-4a80-b3ea-0b9b0db2e0ed)
 [![AWS Certified Solutions Architect – Professional](https://images.credly.com/size/80x80/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png)](https://www.credly.com/badges/de4be944-31f2-4cc3-8680-8d2f8ffc0e4e)
 [![AWS Certified Security – Specialty](https://images.credly.com/size/80x80/images/53acdae5-d69f-4dda-b650-d02ed7a50dd7/image.png)](https://www.credly.com/badges/beea18d6-d303-44ea-808c-6cc2cfa53ccc)
 [![AWS Certified Machine Learning Engineer – Associate](https://images.credly.com/size/80x80/images/1a634b4e-3d6b-4a74-b118-c0dcb429e8d2/image.png)](https://www.credly.com/badges/1f345fe7-3ac3-4ad4-839c-06d1832056db)
-[![AWS Certified SysOps Administrator – Associate](https://images.credly.com/size/80x80/images/f0d3fbb9-bfa7-4017-9989-7bde8eaf42b1/image.png)](https://www.credly.com/badges/80f46ccd-eedf-4b40-b52a-ea999c3d314f)
-[![AWS Certified Developer – Associate](https://images.credly.com/size/80x80/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png)](https://www.credly.com/badges/f4966530-f16c-49d3-ab9a-520f64165fc7)
+[![AWS Certified SysOps Administrator – Associate](https://images.credly.com/size/80x80/images/f0d3fbb9-bfa7-4017-9989-7bde8eaf42b1/image.png)](https://www.credly.com/badges/b866ed63-2c37-4700-bad0-2546ae406b04)
+[![AWS Certified Developer – Associate](https://images.credly.com/size/80x80/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png)](https://www.credly.com/badges/d877c224-e2a2-4db8-90bb-d654e5db1df0)
 [![AWS Certified Solutions Architect – Associate](https://images.credly.com/size/80x80/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png)](https://www.credly.com/badges/b9fbbdc6-341b-4222-8818-89c9bd11e747)
-[![AWS Certified Cloud Practitioner](https://images.credly.com/size/80x80/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png)](https://www.credly.com/badges/516263e7-ee52-46f6-975c-9730e959c9dc)
+[![AWS Certified AI Practitioner](https://images.credly.com/size/80x80/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png)](https://www.credly.com/badges/6db9344a-31ae-475e-af5d-d1728262e500)
+[![AWS Certified Cloud Practitioner](https://images.credly.com/size/80x80/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png)](https://www.credly.com/badges/4bce4895-f7aa-4a21-b8e3-fa5d09fa81c0)
 [![AWS Educate Machine Learning Foundations - Training Badge](https://images.credly.com/size/80x80/images/247efe36-9fa6-4209-ad56-0fd522283872/blob)](https://www.credly.com/badges/4d010f2b-bebf-4a4b-b242-5ad3dea014a5)
 [![AWS Educate Introduction to Cloud 101 - Training Badge](https://images.credly.com/size/80x80/images/e51a8579-188d-4363-8ed1-12ad164ef57b/blob)](https://www.credly.com/badges/7afcc13f-a175-4f65-8dcb-3cbba7328b2c)
 [![AWS Educate Getting Started with Compute - Training Badge](https://images.credly.com/size/80x80/images/7b08cc0e-064b-407d-b70e-323509c3e474/blob)](https://www.credly.com/badges/0f96aa73-23fb-4280-a5b8-e4c0abc57cca)
