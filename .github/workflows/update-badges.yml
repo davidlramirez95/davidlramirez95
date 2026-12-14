@@ -6,15 +6,38 @@ on:
     - cron: "0 2 * * *"
   workflow_dispatch: # Allow manual runs
 
+permissions:
+  contents: write # commit README changes
+  actions: write # re-enable this workflow (keepalive)
+
 jobs:
   update-badges:
     name: Update README with Credly Badges
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
-      - name: Update Badges
-        uses: pemtajo/badge-readme@main
-        with:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Update badges
+        env:
           CREDLY_USER: ${{ secrets.CREDLY_USERNAME }}
-          NUMBER_LAST_BADGES: 0 # Show last 10 badges (0 = all)
+        run: python3 .github/scripts/update_badges.py
+
+      - name: Commit changes
+        run: |
+          if git diff --quiet; then
+            echo "No badge changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Updated README with new badges"
+          git push
+
+      # GitHub disables scheduled workflows after 60 days without repository
+      # activity. Badge commits only happen when a badge changes, so re-enable
+      # the workflow on every run to reset that timer.
+      - name: Keep schedule alive
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/update-badges.yml/enable"
