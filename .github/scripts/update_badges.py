@@ -18,6 +18,9 @@ README = os.environ.get("README_PATH", "README.md")
 SIZE = 80
 START = "<!--START_SECTION:badges-->"
 END = "<!--END_SECTION:badges-->"
+# Display order. A badge joins the first group with a word in its name;
+# anything unmatched (training badges) goes last.
+GROUPS = [("Professional", "Specialty"), ("Associate",), ("Practitioner",)]
 
 
 def fetch_badges(user):
@@ -35,6 +38,15 @@ def fetch_badges(user):
         page += 1
 
 
+def sort_key(badge):
+    name = badge["badge_template"]["name"]
+    group = next(
+        (rank for rank, words in enumerate(GROUPS) if any(w in name for w in words)),
+        len(GROUPS),
+    )
+    return group, -datetime.fromisoformat(badge["issued_at"]).timestamp()
+
+
 def render(badge):
     name = html.escape(badge["badge_template"]["name"])
     img = html.escape(badge["image_url"] or badge["badge_template"]["image_url"])
@@ -50,7 +62,7 @@ def main():
     if not badges:
         # Never wipe the section because of an empty or broken response.
         sys.exit(f"No badges returned for Credly user {USER!r}")
-    badges.sort(key=lambda b: datetime.fromisoformat(b["issued_at"]), reverse=True)
+    badges.sort(key=sort_key)
 
     with open(README, encoding="utf-8") as f:
         readme = f.read()
