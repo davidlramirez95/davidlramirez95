@@ -28,7 +28,7 @@ I'm a freelancer with a background that spans diverse fields, including **Full-s
   
 | **🖥️ Backend** | **🌐 Web Frameworks** | **⚙️ Infrastructure** | **☁️ Cloud Computing** | 💻 API Development | **🤖 AI Tools** |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| Typescript, Go, Java | NodeJS, Spring, RXJS (Reactive programming) | Terraform, CloudFormation, CDK, SAM | DynamoDB, Lambda, EC2, Load Balancer, Cognito (OAuth2.0) | REST API, GraphQL | Claude, Codex |
+| Typescript, Go, Java | NodeJS, Spring, RXJS (Reactive programming) | Terraform, CloudFormation, CDK, SAM | DynamoDB, Lambda, EC2, Load Balancer, Cognito (OAuth2.0) | REST API, GraphQL | Claude Code, Codex |
   
 </div>
 
