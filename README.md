@@ -20,15 +20,15 @@ I'm a freelancer with a background that spans diverse fields, including **Full-s
   <a href="https://skillicons.dev"> 
     <img src="https://skillicons.dev/icons?i=ts,js,go,java,nodejs,graphql,spring,aws,dynamodb,kafka,reactivex,docker" />
     <br>
-    <img src="https://skillicons.dev/icons?i=terraform,bash,webstorm,vscode,yarn,npm,grafana,mysql,git,github,githubactions" />
+    <img src="https://go-skill-icons.vercel.app/api/icons?i=terraform,bash,webstorm,vscode,yarn,npm,grafana,mysql,git,github,githubactions,claude,codex" />
   </a>
 </p>
 
 <div align="center">
   
-| **🖥️ Backend** | **🌐 Web Frameworks** | **⚙️ Infrastructure** | **☁️ Cloud Computing** | 💻 API Development |
-| :---: | :---: | :---: | :---: | :---: |
-| Typescript, Go, Java | NodeJS, Spring, RXJS (Reactive programming) | Terraform, CloudFormation, CDK, SAM | DynamoDB, Lambda, EC2, Load Balancer, Cognito (OAuth2.0) | REST API, GraphQL|
+| **🖥️ Backend** | **🌐 Web Frameworks** | **⚙️ Infrastructure** | **☁️ Cloud Computing** | 💻 API Development | **🤖 AI Tools** |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| Typescript, Go, Java | NodeJS, Spring, RXJS (Reactive programming) | Terraform, CloudFormation, CDK, SAM | DynamoDB, Lambda, EC2, Load Balancer, Cognito (OAuth2.0) | REST API, GraphQL | Claude, Codex |
   
 </div>
 
